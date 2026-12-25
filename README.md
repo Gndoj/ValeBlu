@@ -109,8 +109,4 @@ npm run build
 npm run preview
 ```
 
-## Before Publishing
 
-- Rotate any database password that has previously been committed or shared.
-- Keep real `.env` files out of Git.
-- Add screenshots and a live demo link once the application is deployed.
