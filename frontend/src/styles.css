@@ -1,0 +1,19 @@
+:root {
+  --brand: #1976d2;
+  --brand-dark: #0d47a1;
+}
+body { font-family: 'Segoe UI', sans-serif; background: #f8fafc; }
+.navbar-brand { font-weight: 700; color: var(--brand-dark) !important; }
+.hero {
+  background: linear-gradient(rgba(13,71,161,.45), rgba(13,71,161,.45)),
+              url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600') center/cover;
+  color: #fff; padding: 8rem 1rem; text-align: center;
+}
+.hero h1 { font-size: 3rem; font-weight: 700; }
+.btn-brand { background: var(--brand); color: #fff; }
+.btn-brand:hover { background: var(--brand-dark); color: #fff; }
+.card { transition: transform .2s, box-shadow .2s; border: none; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.1); }
+.facility-icon { font-size: 2.5rem; color: var(--brand); }
+.star { color: #f5b301; }
+footer { background: var(--brand-dark); color: #fff; padding: 2rem 0; margin-top: 4rem; }
